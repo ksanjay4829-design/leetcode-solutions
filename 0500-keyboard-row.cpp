@@ -1,0 +1,1 @@
+vector<string> findWords(vector<string>& w){string rows[3]={"qwertyuiop","asdfghjkl","zxcvbnm"};vector<string>r;for(auto&s:w)for(auto&row:rows){bool ok=true;for(char c:s)if(row.find(tolower(c))==string::npos)ok=false;if(ok)r.push_back(s);}return r;}

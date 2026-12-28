@@ -1,0 +1,1 @@
+vector<string> findRelativeRanks(vector<int>& a){vector<pair<int,int>>p;for(int i=0;i<a.size();i++)p.push_back({a[i],i});sort(p.rbegin(),p.rend());vector<string>r(a.size());string m[3]={"Gold Medal","Silver Medal","Bronze Medal"};for(int i=0;i<p.size();i++)r[p[i].second]=i<3?m[i]:to_string(i+1);return r;}

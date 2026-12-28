@@ -1,0 +1,1 @@
+vector<int> nextGreaterElement(vector<int>& a,vector<int>& b){unordered_map<int,int>m;stack<int>s;for(int x:b){while(!s.empty()&&s.top()<x){m[s.top()]=x;s.pop();}s.push(x);}vector<int>r;for(int x:a)r.push_back(m.count(x)?m[x]:-1);return r;}

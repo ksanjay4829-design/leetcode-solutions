@@ -1,0 +1,1 @@
+bool validPalindrome(string s){auto p=[&](int i,int j){while(i<j)if(s[i++]!=s[j--])return false;return true;};int i=0,j=s.size()-1;while(i<j){if(s[i]!=s[j])return p(i+1,j)||p(i,j-1);i++;j--;}return true;}

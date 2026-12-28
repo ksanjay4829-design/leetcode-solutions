@@ -1,0 +1,1 @@
+bool wordPattern(string p,string s){stringstream in(s);vector<string>w;string x;while(in>>x)w.push_back(x);if(w.size()!=p.size())return false;for(int i=0;i<p.size();i++)for(int j=0;j<i;j++)if((p[i]==p[j])!=(w[i]==w[j]))return false;return true;}

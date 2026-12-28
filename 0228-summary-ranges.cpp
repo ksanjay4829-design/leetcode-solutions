@@ -1,0 +1,1 @@
+vector<string> summaryRanges(vector<int>& a){vector<string>r;for(int i=0;i<a.size();i++){int j=i;while(j+1<a.size()&&a[j+1]==(long long)a[j]+1)j++;r.push_back(i==j?to_string(a[i]):to_string(a[i])+"->"+to_string(a[j]));i=j;}return r;}

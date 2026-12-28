@@ -1,0 +1,1 @@
+int findShortestSubArray(vector<int>& a){unordered_map<int,int>f,c;int d=0,b=0;for(int i=0;i<a.size();i++){if(!f.count(a[i]))f[a[i]]=i;int k=++c[a[i]],len=i-f[a[i]]+1;if(k>d){d=k;b=len;}else if(k==d)b=min(b,len);}return b;}

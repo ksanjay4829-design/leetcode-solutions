@@ -1,0 +1,1 @@
+vector<vector<int>> matrixReshape(vector<vector<int>>& m,int r,int c){int R=m.size(),C=m[0].size();if(R*C!=r*c)return m;vector<vector<int>>o(r,vector<int>(c));for(int i=0;i<R*C;i++)o[i/c][i%c]=m[i/C][i%C];return o;}
